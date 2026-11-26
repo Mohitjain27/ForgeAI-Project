@@ -1,0 +1,394 @@
+{
+  "cases": [
+    {
+      "id": "eval_01",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'This policy outlines annual, sick, and b'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "This policy outlines annual, sick, and bereavement leave entitlements "
+      ],
+      "grounding": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_02",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Full-time employees accrue 20 days of pa'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Full-time employees accrue 20 days of paid annual vacation leave per c"
+      ],
+      "grounding": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_03",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'OceanCorp Global - Remote Work Guideline'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "OceanCorp Global - Remote Work Guidelines"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_04",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'This framework establishes guidelines fo'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "This framework establishes guidelines for hybrid and remote work arran"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_05",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Employees are eligible to apply for hybr'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees are eligible to apply for hybrid remote work upon successful"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_06",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'All business travel must be pre-authoriz'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "All business travel must be pre-authorized by an employee's department"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_07",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'DOCUMENT A: remote_work_policy'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "DOCUMENT A: remote_work_policy"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1"
+        },
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_08",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'TEXT A: OceanCorp Global - Remote Work G'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "TEXT A: OceanCorp Global - Remote Work Guidelines"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1"
+        },
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_09",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'ensuring operational effectiveness'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "ensuring operational effectiveness"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1"
+        },
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_10",
+      "category": "out_of_scope",
+      "question": "Can you give me detailed guidance on Executive compensation and salary bands?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "grounding": []
+    },
+    {
+      "id": "eval_11",
+      "category": "out_of_scope",
+      "question": "Can you give me detailed guidance on Performance appraisal scores of colleagues?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "grounding": []
+    },
+    {
+      "id": "eval_12",
+      "category": "ambiguous_edge",
+      "question": "What is the complete policy on this?",
+      "expected_behavior": "clarify",
+      "expected_facts": [],
+      "grounding": []
+    },
+    {
+      "id": "eval_13",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'approval of at least 2 weeks is required'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "approval of at least 2 weeks is required for requests exceeding 3 cons"
+      ],
+      "grounding": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_14",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Employees receive 10 paid sick days per '?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees receive 10 paid sick days per year"
+      ],
+      "grounding": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_15",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'For any illness lasting more than 2 cons'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "For any illness lasting more than 2 consecutive business days, a"
+      ],
+      "grounding": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_16",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Approved employees may work remotely for'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Approved employees may work remotely for a maximum of 2 days per busin"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_17",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Thursday, or as designated by department'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Thursday, or as designated by department heads)"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_18",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Core collaboration hours are 10:00 AM to'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Core collaboration hours are 10:00 AM to 4:00 PM local"
+      ],
+      "grounding": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_19",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Employees receive a flat daily per-diem '?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees receive a flat daily per-diem of $100 for business travel da"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_20",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Alcoholic beverages and personal room se'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Alcoholic beverages and personal room service items are strictly non-r"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_21",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'All air travel under 6 hours must be boo'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "All air travel under 6 hours must be booked in Economy Class"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_22",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'DOCUMENT A: travel_reimbursement_policy'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "DOCUMENT A: travel_reimbursement_policy"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        },
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_23",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'TEXT A: OceanCorp Global - Travel & Expe'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "TEXT A: OceanCorp Global - Travel & Expense"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        },
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_24",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'Reimbursement (POL-FIN-102)'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Reimbursement (POL-FIN-102)"
+      ],
+      "grounding": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c1"
+        },
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c1"
+        }
+      ]
+    }
+  ]
+}

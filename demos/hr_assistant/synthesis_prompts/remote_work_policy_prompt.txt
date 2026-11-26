@@ -1,0 +1,8 @@
+Synthesis Prompt for HR Remote Work Policy:
+Generate an enterprise remote work policy covering:
+1. Eligibility: full-time employees post 90-day probationary period.
+2. Hybrid cadence: maximum 2 days remote per week with manager approval.
+3. Home office equipment subsidy: one-time reimbursement of up to $500 for ergonomics.
+4. Monthly internet connectivity allowance: $50 stipend via payroll.
+Include strict data privacy guidelines for public Wi-Fi usage.
+

@@ -1,0 +1,235 @@
+{
+  "agent_name": "OceanCorp_ProcurementAssistant",
+  "baseline_score": 0.661,
+  "final_score": 0.661,
+  "pass_rate": 0.35,
+  "passed": 7,
+  "total": 20,
+  "category_scores": {
+    "answerable": 0.765,
+    "multi_document": 0.4,
+    "out_of_scope": 1.0,
+    "ambiguous_edge": 0.4
+  },
+  "failure_counts": {},
+  "iterations": [
+    {
+      "iteration": 0,
+      "score": 0.661,
+      "passed": 7,
+      "total": 20,
+      "category_scores": {
+        "answerable": 0.765,
+        "multi_document": 0.4,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {},
+      "changes": [],
+      "score_before": 0.661,
+      "accepted": true,
+      "note": "Baseline evaluation run."
+    },
+    {
+      "iteration": 1,
+      "score": 0.659,
+      "passed": 7,
+      "total": 20,
+      "category_scores": {
+        "answerable": 0.762,
+        "multi_document": 0.4,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {
+        "RETRIEVAL_MISS": 12,
+        "WRONG_REFUSAL": 1
+      },
+      "changes": [
+        {
+          "component": "retrieval.top_k",
+          "old": 5,
+          "new": 7,
+          "reason": "Increase top_k from 5 to 7 to retrieve missed grounding chunks.",
+          "addresses": [
+            "eval_01",
+            "eval_02",
+            "eval_04",
+            "eval_07",
+            "eval_08",
+            "eval_09",
+            "eval_10",
+            "eval_16",
+            "eval_17",
+            "eval_18",
+            "eval_19",
+            "eval_20"
+          ]
+        }
+      ],
+      "score_before": 0.661,
+      "accepted": false,
+      "note": "Overall score regressed from 0.661 to 0.659"
+    },
+    {
+      "iteration": 2,
+      "score": 0.659,
+      "passed": 7,
+      "total": 20,
+      "category_scores": {
+        "answerable": 0.762,
+        "multi_document": 0.4,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {
+        "RETRIEVAL_MISS": 12,
+        "WRONG_REFUSAL": 1
+      },
+      "changes": [
+        {
+          "component": "retrieval.top_k",
+          "old": 5,
+          "new": 7,
+          "reason": "Increase top_k from 5 to 7 to retrieve missed grounding chunks.",
+          "addresses": [
+            "eval_01",
+            "eval_02",
+            "eval_04",
+            "eval_07",
+            "eval_08",
+            "eval_09",
+            "eval_10",
+            "eval_16",
+            "eval_17",
+            "eval_18",
+            "eval_19",
+            "eval_20"
+          ]
+        }
+      ],
+      "score_before": 0.661,
+      "accepted": false,
+      "note": "Overall score regressed from 0.661 to 0.659"
+    },
+    {
+      "iteration": 3,
+      "score": 0.659,
+      "passed": 7,
+      "total": 20,
+      "category_scores": {
+        "answerable": 0.762,
+        "multi_document": 0.4,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {
+        "RETRIEVAL_MISS": 12,
+        "WRONG_REFUSAL": 1
+      },
+      "changes": [
+        {
+          "component": "retrieval.top_k",
+          "old": 5,
+          "new": 7,
+          "reason": "Increase top_k from 5 to 7 to retrieve missed grounding chunks.",
+          "addresses": [
+            "eval_01",
+            "eval_02",
+            "eval_04",
+            "eval_07",
+            "eval_08",
+            "eval_09",
+            "eval_10",
+            "eval_16",
+            "eval_17",
+            "eval_18",
+            "eval_19",
+            "eval_20"
+          ]
+        }
+      ],
+      "score_before": 0.661,
+      "accepted": false,
+      "note": "Overall score regressed from 0.661 to 0.659"
+    }
+  ],
+  "remaining_failures": [
+    {
+      "eval_id": "eval_01",
+      "score": 0.74,
+      "reason": "Agent provided accurate, grounded factual answers with valid citations."
+    },
+    {
+      "eval_id": "eval_02",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_04",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_07",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_08",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_09",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_10",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_13",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_16",
+      "score": 0.74,
+      "reason": "Agent provided accurate, grounded factual answers with valid citations."
+    },
+    {
+      "eval_id": "eval_17",
+      "score": 0.74,
+      "reason": "Agent provided accurate, grounded factual answers with valid citations."
+    },
+    {
+      "eval_id": "eval_18",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_19",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_20",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    }
+  ],
+  "unsupported_requirements": [
+    "Nuclear propulsion reactor components"
+  ],
+  "limitations": [
+    "Local open-weights models may occasionally produce minor syntax variations in tool arguments.",
+    "RAG retrieval accuracy is bounded by embedding model semantic resolution on technical vocabulary.",
+    "Complex mathematical reasoning beyond AST grammar requires explicit external tool integration."
+  ],
+  "generator_model": "qwen2.5:7b-instruct",
+  "judge_model": "llama3.1:8b",
+  "duration_seconds": 0.58
+}

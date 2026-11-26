@@ -1,0 +1,22 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+pydantic>=2.0.0
+httpx>=0.25.0
+python-dotenv>=1.0.0
+
+# ── Data / documents ──────────────────────────────────────────────────────────
+pandas>=2.0.0
+pymupdf>=1.23.0
+python-docx>=1.0.0
+reportlab>=4.0.0
+
+# ── Lightweight RAG (no PyTorch / CUDA) ───────────────────────────────────────
+# fastembed bundles all-MiniLM-L6-v2 as ONNX; ~80 MB total vs ~500 MB for
+# sentence-transformers+torch. Drop-in replacement for embed_texts/embed_query.
+fastembed>=0.3.0
+faiss-cpu>=1.7.0
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+streamlit>=1.30.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=7.0.0

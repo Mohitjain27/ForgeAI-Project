@@ -1,0 +1,99 @@
+{
+  "topics": [
+    {
+      "topic": "Compatible engine models for hydraulic pumps and injectors",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c2",
+          "snippet": "Row 1: part_number: HP-3001, description: Marine Main Hydraulic Pump 3000 PSI, compatible_engine: Wartsila 9L46F, suppli"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in spare_parts.csv (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Unit costs and lead times for spare parts",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c1",
+          "snippet": "CSV File: spare_parts.csv\nColumns: part_number, description, compatible_engine, supplier_code, unit_cost_usd, lead_time_"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in spare_parts.csv (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Supplier A volume discount tiers",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1",
+          "snippet": "Commercial Supply Agreement - Oceanic Precision\nParts (SUP-B)\n1. Vendor Profile & Capabilities\nSupplier B (Oceanic Preci"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in supplier_B.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Supplier B minimum order quantities and volume discount threshold",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1",
+          "snippet": "Commercial Supply Agreement - Oceanic Precision\nParts (SUP-B)\n1. Vendor Profile & Capabilities\nSupplier B (Oceanic Preci"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in supplier_B.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Warranty periods for Suppliers A and B",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c3",
+          "snippet": "5. Warranty Coverage\nMechanical components and hydraulic assemblies are protected by a standard 12-month manufacturer\nre"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in supplier_A.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Calculate order total including discounts and express freight",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c2",
+          "snippet": "3. Standard Payment & Settlement Terms\nAll invoices are issued under Net 30 payment terms following bill of lading verif"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in supplier_A.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Nuclear propulsion reactor components",
+      "status": "UNSUPPORTED",
+      "evidence": [],
+      "reason": "Knowledge base contains no documentation or evidence regarding this topic.",
+      "recommendation": "Route to refusal scope; advise user to consult external resources."
+    }
+  ],
+  "supported_count": 6,
+  "partially_supported_count": 0,
+  "unsupported_count": 1,
+  "overall_groundability_score": 0.857
+}

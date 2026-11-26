@@ -1,0 +1,13 @@
+part_number,description,compatible_engine,supplier_code,unit_cost_usd,lead_time_days
+HP-3001,Marine Main Hydraulic Pump 3000 PSI,Wartsila 9L46F,SUP-A,4200.0,14
+HP-3002,Auxiliary Hydraulic Steering Pump,MAN 32/44CR,SUP-A,2850.0,10
+FI-1044,High-Pressure Common Rail Fuel Injector,MAN 32/44CR,SUP-B,850.0,7
+FI-1045,Heavy Fuel Oil Injector Nozzle Assembly,Wartsila 9L46F,SUP-B,620.0,5
+TB-8012,Turbocharger Ceramic Roller Bearing,Wartsila 9L46F,SUP-A,3100.0,21
+TB-8015,Exhaust Gas Turbocharger Rotor Shaft,MAN 32/44CR,SUP-A,5400.0,28
+GK-5001,Cylinder Head Gasket Seal Kit (Set of 6),Wartsila 9L46F,SUP-B,450.0,3
+GK-5002,Exhaust Manifold High-Temp Gasket Kit,MAN 32/44CR,SUP-B,380.0,4
+CL-2201,Cast Iron Cylinder Liner 460mm Bore,Wartsila 9L46F,SUP-A,6800.0,30
+CL-2202,Cylinder Liner Anti-Polishing Ring,MAN 32/44CR,SUP-B,1250.0,12
+OF-9001,Duplex Lube Oil Filter Cartridge,Wartsila 9L46F,SUP-B,180.0,2
+OF-9002,Centrifugal Oil Purifier Element,MAN 32/44CR,SUP-A,340.0,5

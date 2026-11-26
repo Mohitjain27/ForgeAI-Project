@@ -1,0 +1,8 @@
+Synthesis Prompt for HR Travel Reimbursement Policy:
+Generate corporate travel and expense reimbursement guidelines:
+1. Lodging: maximum reimbursement of $250 per night in standard tier cities.
+2. Meal per-diem: $100 per full travel day ($25 breakfast, $30 lunch, $45 dinner).
+3. Airfare: economy class mandatory for flights under 6 hours.
+4. Expense reporting: itemized receipts mandatory for expenses exceeding $25 within 30 days.
+5. Vacation extension clause: personal vacation days during business trips require prior VP approval (partially conflicts with standard leave policy self-approval).
+

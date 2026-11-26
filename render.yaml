@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: forgeai
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: FORGE_LOG_LEVEL
+        value: INFO
+      # ── Point to external Ollama/vLLM, or leave blank → Built-in Simulator ──
+      - key: OLLAMA_BASE_URL
+        value: ""
+      - key: FORGE_GENERATOR_MODEL
+        value: qwen2.5:7b-instruct
+      - key: FORGE_JUDGE_MODEL
+        value: llama3.1:8b
+      # ── Prevent OpenBLAS/MKL thread bloat (saves ~30-50 MB RSS) ────────────
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: MKL_NUM_THREADS
+        value: "1"
+      # ── fastembed ONNX model cache (persisted across restarts if disk exists) ─
+      - key: FASTEMBED_CACHE_PATH
+        value: /tmp/fastembed_cache
+

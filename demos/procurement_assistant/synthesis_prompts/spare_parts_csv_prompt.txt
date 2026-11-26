@@ -1,0 +1,6 @@
+Synthesis Prompt for Procurement Spare Parts CSV:
+Generate a structured CSV file for marine ship engine spare parts with the following columns:
+part_number,description,compatible_engine,supplier_code,unit_cost_usd,lead_time_days
+Include at least 15 realistic parts such as hydraulic pumps, fuel injectors, turbocharger bearings, gasket kits, cylinder liners, and oil filters.
+Cover suppliers SUP-A and SUP-B.
+

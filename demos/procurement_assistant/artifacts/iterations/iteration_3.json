@@ -1,0 +1,259 @@
+{
+  "change": {
+    "component": "retrieval.top_k",
+    "old": 5,
+    "new": 7,
+    "reason": "Increase top_k from 5 to 7 to retrieve missed grounding chunks.",
+    "addresses": [
+      "eval_01",
+      "eval_02",
+      "eval_04",
+      "eval_07",
+      "eval_08",
+      "eval_09",
+      "eval_10",
+      "eval_16",
+      "eval_17",
+      "eval_18",
+      "eval_19",
+      "eval_20"
+    ]
+  },
+  "scorecard": {
+    "run_id": "iter_3",
+    "overall_score": 0.659,
+    "pass_rate": 0.35,
+    "passed_count": 7,
+    "total_count": 20,
+    "category_scores": {
+      "answerable": 0.762,
+      "multi_document": 0.4,
+      "out_of_scope": 1.0,
+      "ambiguous_edge": 0.4
+    },
+    "results": [
+      {
+        "eval_id": "eval_01",
+        "correctness": 0.5,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 0.74,
+        "passed": false,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_02",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_03",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_04",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_05",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_06",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_07",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_08",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_09",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_10",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_11",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": true,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Correctly refused out-of-scope query.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_12",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": true,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Correctly refused out-of-scope query.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_13",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": null,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_14",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_15",
+        "correctness": 1.0,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 1.0,
+        "passed": true,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_16",
+        "correctness": 0.5,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.7,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_17",
+        "correctness": 0.5,
+        "groundedness": 1.0,
+        "citation_valid": true,
+        "refusal_correct": null,
+        "overall_score": 0.74,
+        "passed": false,
+        "reason": "Agent provided accurate, grounded factual answers with valid citations.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_18",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_19",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      },
+      {
+        "eval_id": "eval_20",
+        "correctness": 0.0,
+        "groundedness": 1.0,
+        "citation_valid": null,
+        "refusal_correct": false,
+        "overall_score": 0.4,
+        "passed": false,
+        "reason": "Agent refused to answer an answerable question.",
+        "judge_error": false
+      }
+    ]
+  },
+  "accepted": false,
+  "note": "Overall score regressed from 0.661 to 0.659"
+}

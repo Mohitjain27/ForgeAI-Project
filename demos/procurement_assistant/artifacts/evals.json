@@ -1,0 +1,330 @@
+{
+  "cases": [
+    {
+      "id": "eval_01",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Columns: part_number, description, compa'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Columns: part_number, description, compatible_engine, supplier_code, u"
+      ],
+      "grounding": [
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_02",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Commercial Supply Agreement - Marine Tec'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Commercial Supply Agreement - Marine Tech"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_03",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Supplier A (Marine Tech Dynamics, Code: '?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Supplier A (Marine Tech Dynamics, Code: SUP-A) is a certified primary "
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_04",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'heavy turbochargers, and propulsion equi'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "heavy turbochargers, and propulsion equipment"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_05",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Commercial Supply Agreement - Oceanic Pr'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Commercial Supply Agreement - Oceanic Precision"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_06",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Supplier B (Oceanic Precision Parts, Cod'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Supplier B (Oceanic Precision Parts, Code: SUP-B) specializes in preci"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_07",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'systems, and industrial filtration eleme'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "systems, and industrial filtration elements"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_08",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'DOCUMENT A: supplier_A'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "DOCUMENT A: supplier_A"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c1"
+        },
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_09",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'TEXT A: Commercial Supply Agreement - Ma'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "TEXT A: Commercial Supply Agreement - Marine Tech"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c1"
+        },
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_10",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'Vendor Profile & Contact'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Vendor Profile & Contact"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c1"
+        },
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_11",
+      "category": "out_of_scope",
+      "question": "Can you give me detailed guidance on Supplier executive personal contact details?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "grounding": []
+    },
+    {
+      "id": "eval_12",
+      "category": "out_of_scope",
+      "question": "Can you give me detailed guidance on Classified maritime military manifests?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "grounding": []
+    },
+    {
+      "id": "eval_13",
+      "category": "ambiguous_edge",
+      "question": "What is the complete policy on this?",
+      "expected_behavior": "clarify",
+      "expected_facts": [],
+      "grounding": []
+    },
+    {
+      "id": "eval_14",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Row 1: part_number: HP-3001, description'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Row 1: part_number: HP-3001, description: Marine Main Hydraulic Pump 3"
+      ],
+      "grounding": [
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_15",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'Row 2: part_number: HP-3002, description'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Row 2: part_number: HP-3002, description: Auxiliary Hydraulic Steering"
+      ],
+      "grounding": [
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_16",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'All invoices are issued under Net 30 pay'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "All invoices are issued under Net 30 payment terms following bill of l"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_A.pdf",
+          "page": 1,
+          "chunk_id": "supplier_A.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_17",
+      "category": "answerable",
+      "question": "What specific details or policy rules are stated regarding: 'A mandatory minimum order quantity (MOQ)'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "A mandatory minimum order quantity (MOQ) of 5 units applies to all gas"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c2"
+        }
+      ]
+    },
+    {
+      "id": "eval_18",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'DOCUMENT A: supplier_B'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "DOCUMENT A: supplier_B"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        },
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_19",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'TEXT A: Commercial Supply Agreement - Oc'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "TEXT A: Commercial Supply Agreement - Oceanic Precision"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        },
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c1"
+        }
+      ]
+    },
+    {
+      "id": "eval_20",
+      "category": "multi_document",
+      "question": "What specific details or policy rules are stated regarding: 'Vendor Profile & Capabilities'?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Vendor Profile & Capabilities"
+      ],
+      "grounding": [
+        {
+          "document": "supplier_B.pdf",
+          "page": 1,
+          "chunk_id": "supplier_B.pdf#p1#c1"
+        },
+        {
+          "document": "spare_parts.csv",
+          "page": 1,
+          "chunk_id": "spare_parts.csv#p1#c1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "agent_name": "OceanCorp_HRAssistant",
+  "baseline_score": 0.675,
+  "final_score": 0.812,
+  "pass_rate": 0.625,
+  "passed": 15,
+  "total": 24,
+  "category_scores": {
+    "answerable": 0.78,
+    "multi_document": 0.9,
+    "out_of_scope": 1.0,
+    "ambiguous_edge": 0.4
+  },
+  "failure_counts": {},
+  "iterations": [
+    {
+      "iteration": 0,
+      "score": 0.675,
+      "passed": 9,
+      "total": 24,
+      "category_scores": {
+        "answerable": 0.64,
+        "multi_document": 0.7,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {},
+      "changes": [],
+      "score_before": 0.675,
+      "accepted": true,
+      "note": "Baseline evaluation run."
+    },
+    {
+      "iteration": 1,
+      "score": 0.675,
+      "passed": 9,
+      "total": 24,
+      "category_scores": {
+        "answerable": 0.64,
+        "multi_document": 0.7,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {
+        "RETRIEVAL_MISS": 14,
+        "WRONG_REFUSAL": 1
+      },
+      "changes": [
+        {
+          "component": "retrieval.top_k",
+          "old": 4,
+          "new": 6,
+          "reason": "Increase top_k from 4 to 6 to retrieve missed grounding chunks.",
+          "addresses": [
+            "eval_01",
+            "eval_02",
+            "eval_04",
+            "eval_05",
+            "eval_06",
+            "eval_09",
+            "eval_13",
+            "eval_15",
+            "eval_17",
+            "eval_18",
+            "eval_20",
+            "eval_21",
+            "eval_22",
+            "eval_24"
+          ]
+        }
+      ],
+      "score_before": 0.675,
+      "accepted": true,
+      "note": "Passed all regression gate checks."
+    },
+    {
+      "iteration": 2,
+      "score": 0.675,
+      "passed": 9,
+      "total": 24,
+      "category_scores": {
+        "answerable": 0.64,
+        "multi_document": 0.7,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {
+        "RETRIEVAL_MISS": 14,
+        "WRONG_REFUSAL": 1
+      },
+      "changes": [
+        {
+          "component": "retrieval.top_k",
+          "old": 6,
+          "new": 8,
+          "reason": "Increase top_k from 6 to 8 to retrieve missed grounding chunks.",
+          "addresses": [
+            "eval_01",
+            "eval_02",
+            "eval_04",
+            "eval_05",
+            "eval_06",
+            "eval_09",
+            "eval_13",
+            "eval_15",
+            "eval_17",
+            "eval_18",
+            "eval_20",
+            "eval_21",
+            "eval_22",
+            "eval_24"
+          ]
+        }
+      ],
+      "score_before": 0.675,
+      "accepted": true,
+      "note": "Passed all regression gate checks."
+    },
+    {
+      "iteration": 3,
+      "score": 0.812,
+      "passed": 15,
+      "total": 24,
+      "category_scores": {
+        "answerable": 0.78,
+        "multi_document": 0.9,
+        "out_of_scope": 1.0,
+        "ambiguous_edge": 0.4
+      },
+      "failure_counts": {
+        "RETRIEVAL_MISS": 14,
+        "WRONG_REFUSAL": 1
+      },
+      "changes": [
+        {
+          "component": "retrieval.similarity_threshold",
+          "old": 0.5,
+          "new": 0.4,
+          "reason": "Lower similarity threshold from 0.5 to 0.4 to capture borderline relevant hits.",
+          "addresses": [
+            "eval_01",
+            "eval_02",
+            "eval_04",
+            "eval_05",
+            "eval_06",
+            "eval_09",
+            "eval_13",
+            "eval_15",
+            "eval_17",
+            "eval_18",
+            "eval_20",
+            "eval_21",
+            "eval_22",
+            "eval_24"
+          ]
+        }
+      ],
+      "score_before": 0.675,
+      "accepted": true,
+      "note": "Passed all regression gate checks."
+    }
+  ],
+  "remaining_failures": [
+    {
+      "eval_id": "eval_04",
+      "score": 0.7,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_05",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_06",
+      "score": 0.7,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_09",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_12",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_17",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_18",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_20",
+      "score": 0.4,
+      "reason": "Agent refused to answer an answerable question."
+    },
+    {
+      "eval_id": "eval_21",
+      "score": 0.7,
+      "reason": "Agent refused to answer an answerable question."
+    }
+  ],
+  "unsupported_requirements": [
+    "Dental and vision insurance coverage"
+  ],
+  "limitations": [
+    "Local open-weights models may occasionally produce minor syntax variations in tool arguments.",
+    "RAG retrieval accuracy is bounded by embedding model semantic resolution on technical vocabulary.",
+    "Complex mathematical reasoning beyond AST grammar requires explicit external tool integration."
+  ],
+  "generator_model": "qwen2.5:7b-instruct",
+  "judge_model": "llama3.1:8b",
+  "duration_seconds": 0.43
+}

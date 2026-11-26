@@ -1,0 +1,113 @@
+{
+  "topics": [
+    {
+      "topic": "Annual leave accrual and carryover limits",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c3",
+          "snippet": "4. Bereavement Leave\nUp to 3 consecutive days of paid bereavement leave are granted in the event of the loss of an immed"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in leave_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Sick leave medical certificate requirements",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c2",
+          "snippet": "Advance\napproval of at least 2 weeks is required for requests exceeding 3 consecutive business days. 3. Sick Leave & Med"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in leave_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Bereavement leave duration",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "leave_policy.pdf",
+          "page": 1,
+          "chunk_id": "leave_policy.pdf#p1#c3",
+          "snippet": "4. Bereavement Leave\nUp to 3 consecutive days of paid bereavement leave are granted in the event of the loss of an immed"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in leave_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Remote work probationary eligibility and hybrid schedule",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c1",
+          "snippet": "OceanCorp Global - Remote Work Guidelines\n(POL-HR-204)\n1. Objective\nThis framework establishes guidelines for hybrid and"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in remote_work_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Home office equipment stipend cap",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c3",
+          "snippet": "5. Internet & Connectivity Reimbursement\nA recurring monthly stipend of $50 is credited directly via payroll to subsidiz"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in remote_work_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Internet subsidy amount",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "remote_work_policy.pdf",
+          "page": 1,
+          "chunk_id": "remote_work_policy.pdf#p1#c3",
+          "snippet": "5. Internet & Connectivity Reimbursement\nA recurring monthly stipend of $50 is credited directly via payroll to subsidiz"
+        }
+      ],
+      "reason": "Directly substantiated by evidence in remote_work_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Travel meal per-diem and lodging maximums",
+      "status": "SUPPORTED",
+      "evidence": [
+        {
+          "document": "travel_reimbursement_policy.pdf",
+          "page": 1,
+          "chunk_id": "travel_reimbursement_policy.pdf#p1#c2",
+          "snippet": "3. Daily Meal Per-Diem\nEmployees receive a flat daily per-diem of $100 for business travel days: $25 for breakfast, $30 "
+        }
+      ],
+      "reason": "Directly substantiated by evidence in travel_reimbursement_policy.pdf (page 1).",
+      "recommendation": "Include as core competency."
+    },
+    {
+      "topic": "Dental and vision insurance coverage",
+      "status": "UNSUPPORTED",
+      "evidence": [],
+      "reason": "Knowledge base lacks adequate evidence (max similarity 0.192). Original reason: Knowledge base contains no documentation or evidence regarding this topic.",
+      "recommendation": "Route to refusal scope; advise user to consult external resources."
+    }
+  ],
+  "supported_count": 7,
+  "partially_supported_count": 0,
+  "unsupported_count": 1,
+  "overall_groundability_score": 0.875
+}

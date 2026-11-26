@@ -1,0 +1,7 @@
+Synthesis Prompt for Supplier A Commercial Terms PDF:
+Generate a supplier terms and pricing agreement for Supplier A (Marine Tech Dynamics, code: SUP-A):
+1. Volume discount: 5% discount on orders exceeding $5,000; 12% discount on orders exceeding $15,000.
+2. Payment terms: Net 30 days upon invoice receipt.
+3. Express air freight: $450 surcharge for 48-hour delivery.
+4. Warranty: standard 12-month manufacturer replacement warranty on mechanical parts.
+
